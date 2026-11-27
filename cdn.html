@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta content="Global CDN | Qidian Tech Limited multi-cloud and CDN solutions" name="description" />
+    <link href="https://xinqidian.co/cdn.html" rel="canonical" />
+    <title>Global CDN | Qidian Tech</title>
+    <link href="styles.css?v=13" rel="stylesheet" />
+    <link href="favicon.svg" rel="icon" type="image/svg+xml" />
+</head>
+
+<body class="page-cdn">
+    <div class="top">
+        <div class="wrap"><span>Hong Kong · Cloud technology solutions</span><a
+                href="mailto:sales@xinqidian.co">sales@xinqidian.co</a></div>
+    </div>
+    <header>
+        <div class="wrap nav"><a aria-label="Qidian Tech home" class="brand" href="index.html"><img
+                    alt="Qidian Tech — Cloud Solutions" height="50" src="logo.svg" width="220" /></a><button
+                aria-controls="navigation" aria-expanded="false" class="menu">Menu</button>
+            <nav id="navigation"><a href="index.html">Home</a><a aria-current="page" href="cdn.html">Global CDN</a>
+                <div class="dropdown"><button aria-expanded="false" class="dropbtn" type="button">Cloud Providers
+                        <span>▾</span></button>
+                    <div class="dropmenu"><a href="aws.html">Amazon Web Services</a><a href="alibaba.html">Alibaba
+                            Cloud</a><a href="tencent.html">Tencent Cloud</a><a href="cloudflare.html">Cloudflare</a>
+                    </div>
+                </div>
+                <div class="dropdown"><button aria-expanded="false" class="dropbtn" type="button">Solutions
+                        <span>▾</span></button>
+                    <div class="dropmenu"><a href="multi-cloud.html">Multi-Cloud Management</a><a
+                            href="billing.html">Cloud Billing</a><a href="migration.html">Cloud Migration</a><a
+                            href="cost-optimization.html">Cost Optimisation</a></div>
+                </div><a href="about.html">About</a><a href="faq.html">Support</a><a class="btn"
+                    href="contact.html">Contact Sales</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="hero delivery-hero">
+            <div class="wrap hero-grid">
+                <div>
+                    <div class="hero-tags"><span>Static &amp; dynamic delivery</span><span>Media
+                            acceleration</span><span>Regional routing</span></div>
+                    <div class="eyebrow">Global CDN</div>
+                    <h1>Performance at the edge.<br /><span class="hero-accent">Closer to every user.</span></h1>
+                    <p>Design content delivery around your audience, origin infrastructure, traffic patterns and
+                        security requirements.</p>
+                    <div class="actions"><a class="btn" href="#cdn-plans">Explore CDN plans →</a><a class="btn outline"
+                            href="#cdn-estimate">Estimate origin traffic</a></div>
+                </div>
+                <div class="globe-art inline-globe"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 420"
+                        role="img" aria-label="Conceptual global network illustration">
+                        <defs>
+                            <radialGradient id="g">
+                                <stop stop-color="#1969ba" />
+                                <stop offset="1" stop-color="#09264d" />
+                            </radialGradient>
+                            <linearGradient id="l">
+                                <stop stop-color="#06b6d4" />
+                                <stop offset="1" stop-color="#8edfff" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="270" cy="210" r="174" fill="url(#g)" stroke="#66d9f5" stroke-width="1.5" />
+                        <g fill="none" stroke="#83cafa" opacity=".45">
+                            <ellipse cx="270" cy="210" rx="85" ry="174" />
+                            <ellipse cx="270" cy="210" rx="140" ry="174" />
+                            <ellipse cx="270" cy="210" rx="174" ry="60" />
+                            <ellipse cx="270" cy="210" rx="154" ry="115" />
+                            <path d="M96 210H444M270 36V384" />
+                        </g>
+                        <g fill="none" stroke="url(#l)" stroke-width="3">
+                            <path d="M130 165Q240 15 383 130T355 290Q230 360 158 260Q300 85 383 130" />
+                            <path d="M130 165Q240 260 355 290M158 260Q225 110 383 130" />
+                        </g>
+                        <g fill="#c5faff" stroke="#06b6d4" stroke-width="5">
+                            <circle cx="130" cy="165" r="6" />
+                            <circle cx="383" cy="130" r="6" />
+                            <circle cx="355" cy="290" r="6" />
+                            <circle cx="158" cy="260" r="6" />
+                        </g>
+                        <g font-family="Arial" font-size="13" fill="white">
+                            <rect x="14" y="83" width="125" height="35" rx="6" fill="#123a68" stroke="#75c9eb" /><text
+                                x="26" y="105">Origin services</text>
+                            <rect x="389" y="70" width="137" height="35" rx="6" fill="#123a68" stroke="#75c9eb" /><text
+                                x="401" y="92">Edge delivery</text>
+                            <rect x="350" y="344" width="158" height="35" rx="6" fill="#123a68" stroke="#75c9eb" /><text
+                                x="362" y="366">Global audiences</text>
+                        </g>
+                    </svg></div>
+            </div>
+        </div>
+        <section class="cdn-plan-section" id="cdn-plans">
+            <div class="wrap">
+                <div class="heading">
+                    <div class="eyebrow">CDN subscriptions</div>
+                    <h2>Choose your CDN plan</h2>
+                    <p>Flexible content delivery for websites, applications and media.</p>
+                </div>
+                <div class="plan-controls">
+                    <div><label for="cdn-region">Delivery option</label><select id="cdn-region">
+                            <option>Global CDN</option>
+                            <option>Asia CDN</option>
+                            <option>China Acceleration</option>
+                        </select></div>
+                    <div><label for="cdn-period">Billing period</label>
+                        <div class="billing-switch" role="group" aria-label="Billing period"><button type="button"
+                                data-period="Monthly" aria-pressed="true">Monthly</button><button type="button"
+                                data-period="Annually" aria-pressed="false">Annually <span>20% less</span></button>
+                        </div><input type="hidden" id="cdn-period" value="Monthly">
+                    </div>
+                </div>
+                <div class="cdn-plan-grid">
+                    <article class="cdn-plan card ">
+                        <h3>Starter</h3>
+                        <p class="plan-audience">Small websites and blogs</p>
+                        <div class="price-block">
+                            <div class="price-main" data-price>$25.00</div>
+                            <div class="price-unit">USD / month</div>
+                            <div class="price-billed" data-billed>Billed monthly</div>
+                            <div class="price-saving" data-saving hidden></div>
+                        </div>
+                        <dl>
+                            <dt>Monthly traffic</dt>
+                            <dd>500 GB</dd>
+                            <dt>Domains</dt>
+                            <dd>3</dd>
+                            <dt>Delivery</dt>
+                            <dd>HTTPS / TLS</dd>
+                            <dt>Management</dt>
+                            <dd>Cache rules &amp; analytics</dd>
+                            <dt>Security</dt>
+                            <dd>Origin protection options</dd>
+                        </dl><a class="btn cdn-buy" data-price="25" data-name="Starter" data-traffic="500 GB"
+                            data-domains="3"
+                            href="https://wa.me/85268561065?text=Hello%20Qidian%20Tech%2C%20I%20would%20like%20to%20purchase%20the%20Starter%20CDN%20plan.%0ADelivery%20option%3A%20Global%20CDN%0ATraffic%3A%20500%20GB%20per%20month%0ADomains%3A%203%0ABilling%3A%20Monthly%0APlease%20confirm%20pricing%20and%20activation."
+                            target="_blank" rel="noopener noreferrer">Select plan →</a>
+                    </article>
+                    <article class="cdn-plan card featured-plan">
+                        <h3>Business</h3>
+                        <p class="plan-audience">Business and e-commerce</p>
+                        <div class="price-block">
+                            <div class="price-main" data-price>$79.00</div>
+                            <div class="price-unit">USD / month</div>
+                            <div class="price-billed" data-billed>Billed monthly</div>
+                            <div class="price-saving" data-saving hidden></div>
+                        </div>
+                        <dl>
+                            <dt>Monthly traffic</dt>
+                            <dd>2 TB</dd>
+                            <dt>Domains</dt>
+                            <dd>10</dd>
+                            <dt>Delivery</dt>
+                            <dd>HTTPS / TLS</dd>
+                            <dt>Management</dt>
+                            <dd>Cache rules &amp; analytics</dd>
+                            <dt>Security</dt>
+                            <dd>Origin protection options</dd>
+                        </dl><a class="btn cdn-buy" data-price="79" data-name="Business" data-traffic="2 TB"
+                            data-domains="10"
+                            href="https://wa.me/85268561065?text=Hello%20Qidian%20Tech%2C%20I%20would%20like%20to%20purchase%20the%20Business%20CDN%20plan.%0ADelivery%20option%3A%20Global%20CDN%0ATraffic%3A%202%20TB%20per%20month%0ADomains%3A%2010%0ABilling%3A%20Monthly%0APlease%20confirm%20pricing%20and%20activation."
+                            target="_blank" rel="noopener noreferrer">Select plan →</a>
+                    </article>
+                    <article class="cdn-plan card ">
+                        <h3>Professional</h3>
+                        <p class="plan-audience">High-traffic applications</p>
+                        <div class="price-block">
+                            <div class="price-main" data-price>$249.00</div>
+                            <div class="price-unit">USD / month</div>
+                            <div class="price-billed" data-billed>Billed monthly</div>
+                            <div class="price-saving" data-saving hidden></div>
+                        </div>
+                        <dl>
+                            <dt>Monthly traffic</dt>
+                            <dd>10 TB</dd>
+                            <dt>Domains</dt>
+                            <dd>25</dd>
+                            <dt>Delivery</dt>
+                            <dd>HTTPS / TLS</dd>
+                            <dt>Management</dt>
+                            <dd>Cache rules &amp; analytics</dd>
+                            <dt>Security</dt>
+                            <dd>Origin protection options</dd>
+                        </dl><a class="btn cdn-buy" data-price="249" data-name="Professional" data-traffic="10 TB"
+                            data-domains="25"
+                            href="https://wa.me/85268561065?text=Hello%20Qidian%20Tech%2C%20I%20would%20like%20to%20purchase%20the%20Professional%20CDN%20plan.%0ADelivery%20option%3A%20Global%20CDN%0ATraffic%3A%2010%20TB%20per%20month%0ADomains%3A%2025%0ABilling%3A%20Monthly%0APlease%20confirm%20pricing%20and%20activation."
+                            target="_blank" rel="noopener noreferrer">Select plan →</a>
+                    </article>
+                    <article class="cdn-plan card ">
+                        <h3>Enterprise</h3>
+                        <p class="plan-audience">Large-scale workloads</p>
+                        <div class="price-block">
+                            <div class="price-main" data-price>Custom</div>
+                            <div class="price-unit">Tailored pricing</div>
+                            <div class="price-billed" data-billed>Contact sales</div>
+                            <div class="price-saving" data-saving hidden></div>
+                        </div>
+                        <dl>
+                            <dt>Monthly traffic</dt>
+                            <dd>Custom</dd>
+                            <dt>Domains</dt>
+                            <dd>Custom</dd>
+                            <dt>Delivery</dt>
+                            <dd>HTTPS / TLS</dd>
+                            <dt>Management</dt>
+                            <dd>Cache rules &amp; analytics</dd>
+                            <dt>Security</dt>
+                            <dd>Origin protection options</dd>
+                        </dl><a class="btn cdn-buy" data-price="" data-name="Enterprise" data-traffic="Custom"
+                            data-domains="Custom"
+                            href="https://wa.me/85268561065?text=Hello%20Qidian%20Tech%2C%20I%20would%20like%20to%20purchase%20the%20Enterprise%20CDN%20plan.%0ADelivery%20option%3A%20Global%20CDN%0ATraffic%3A%20Custom%20per%20month%0ADomains%3A%20Custom%0ABilling%3A%20Monthly%0APlease%20confirm%20pricing%20and%20activation."
+                            target="_blank" rel="noopener noreferrer">Select plan →</a>
+                    </article>
+                </div>
+                <p class="small plan-note">USD · Final pricing and availability subject to confirmation.</p>
+                <div class="plan-comparison">
+                    <h3>Compare plans</h3>
+                    <div class="table-scroll">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Features</th>
+                                    <th>Starter</th>
+                                    <th>Business</th>
+                                    <th>Professional</th>
+                                    <th>Enterprise</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Monthly traffic</td>
+                                    <td>500 GB</td>
+                                    <td>2 TB</td>
+                                    <td>10 TB</td>
+                                    <td>Custom</td>
+                                </tr>
+                                <tr>
+                                    <td>Domains</td>
+                                    <td>3</td>
+                                    <td>10</td>
+                                    <td>25</td>
+                                    <td>Custom</td>
+                                </tr>
+                                <tr>
+                                    <td>HTTPS / TLS</td>
+                                    <td>Included</td>
+                                    <td>Included</td>
+                                    <td>Included</td>
+                                    <td>Custom</td>
+                                </tr>
+                                <tr>
+                                    <td>Cache management</td>
+                                    <td>Included</td>
+                                    <td>Included</td>
+                                    <td>Included</td>
+                                    <td>Custom</td>
+                                </tr>
+                                <tr>
+                                    <td>Traffic analytics</td>
+                                    <td>Included</td>
+                                    <td>Included</td>
+                                    <td>Included</td>
+                                    <td>Custom</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="cdn-process pale">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>How content delivery works</h2>
+                </div>
+                <div class="delivery-flow">
+                    <div><b>01 / User request</b>
+                        <p>DNS directs requests toward a suitable edge.</p>
+                    </div>
+                    <div><b>02 / Edge cache</b>
+                        <p>Eligible cached content is served close to the audience.</p>
+                    </div>
+                    <div><b>03 / Origin</b>
+                        <p>Cache misses and dynamic requests reach the application.</p>
+                    </div>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Static content</h3>
+                        <p>Set cache keys, TTLs, compression and invalidation policies for images, scripts and
+                            downloads.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Dynamic content</h3>
+                        <p>Review route selection, HTTP connection reuse, TLS and origin response times.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Video &amp; large files</h3>
+                        <p>Evaluate range requests, segmented streaming and origin capacity.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>Platform overview</h2>
+                </div>
+                <p class="reading">A content delivery network distributes eligible content through edge locations to
+                    reduce the distance between users and origins. Design depends on user geography, content type,
+                    cacheability and security requirements.</p>
+                <div class="grid">
+                    <article class="card">
+                        <h3>E-commerce</h3>
+                        <p>Cache images and scripts while bypassing personalised checkout responses.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Software distribution</h3>
+                        <p>Deliver large downloads with appropriate cache and range-request behaviour.</p>
+                    </article>
+                    <article class="card">
+                        <h3>International websites</h3>
+                        <p>Measure latency by region and evaluate routing, origin placement and local requirements.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="" id="catalogue">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>Products and services</h2>
+                </div>
+                <div class="toolbar"><label for="product-search">Search products</label><input id="product-search"
+                        placeholder="Search by name or keyword" /><label for="product-category">Category</label><select
+                        id="product-category">
+                        <option value="">All categories</option>
+                        <option>CDN</option>
+                        <option>Networking</option>
+                        <option>Security</option>
+                    </select></div>
+                <p aria-live="polite" class="resultcount" id="product-count"></p>
+                <div class="grid products">
+                    <article class="card"><span class="category">CDN</span>
+                        <h3>Static Content Delivery</h3>
+                        <p>Cache images, scripts and downloadable assets.</p>
+                        <details class="product-detail">
+                            <summary>Technical details</summary>
+                            <p>Set cache headers, expiry and invalidation policies for images, scripts and downloads.
+                                Monitor hit ratio and origin offload.</p>
+                        </details>
+                    </article>
+                    <article class="card"><span class="category">CDN</span>
+                        <h3>Dynamic Acceleration</h3>
+                        <p>Optimise delivery of dynamic content.</p>
+                        <details class="product-detail">
+                            <summary>Technical details</summary>
+                            <p>Evaluate connection reuse, routing and protocol optimisation for responses that cannot be
+                                cached.</p>
+                        </details>
+                    </article>
+                    <article class="card"><span class="category">Networking</span>
+                        <h3>Cross-border Acceleration</h3>
+                        <p>Evaluate routes and regional delivery requirements.</p>
+                        <details class="product-detail">
+                            <summary>Technical details</summary>
+                            <p>Measure performance from target regions; evaluate network routes and applicable local
+                                regulatory requirements.</p>
+                        </details>
+                    </article>
+                    <article class="card"><span class="category">CDN</span>
+                        <h3>Video Delivery</h3>
+                        <p>Delivery options for video workloads.</p>
+                        <details class="product-detail">
+                            <summary>Technical details</summary>
+                            <p>Plan segment caching, bitrate profiles and traffic peaks for streaming or video on
+                                demand.</p>
+                        </details>
+                    </article>
+                    <article class="card"><span class="category">Security</span>
+                        <h3>Origin Protection</h3>
+                        <p>Reduce direct origin exposure.</p>
+                        <details class="product-detail">
+                            <summary>Technical details</summary>
+                            <p>Restrict direct origin access where supported and combine request filtering with
+                                monitoring.</p>
+                        </details>
+                    </article>
+                    <article class="card"><span class="category">Networking</span>
+                        <h3>DNS and TLS</h3>
+                        <p>Domain routing and encrypted delivery.</p>
+                        <details class="product-detail">
+                            <summary>Technical details</summary>
+                            <p>Configure DNS routing, certificates, renewal and HTTPS between clients, edges and
+                                origins.</p>
+                        </details>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="pale">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>Planning your deployment</h2>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Architecture</h3>
+                        <p>Identify application dependencies, availability targets, data location and recovery
+                            requirements.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Commercial considerations</h3>
+                        <p>Review expected usage, traffic, storage, support scope and billing terms. Pricing depends on
+                            configuration and provider.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Operational readiness</h3>
+                        <p>Define access controls, monitoring, backups and ownership before production rollout.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>Common questions</h2>
+                </div>
+                <div class="faq">
+                    <details>
+                        <summary>How do I choose a configuration?</summary>
+                        <p>Start with workload requirements and measured demand, then validate the configuration through
+                            testing.</p>
+                    </details>
+                    <details>
+                        <summary>Can I use an existing account or infrastructure?</summary>
+                        <p>Existing deployments can be assessed for compatibility. Account ownership, access and
+                            commercial arrangements must be confirmed before changes.</p>
+                    </details>
+                    <details>
+                        <summary>How is pricing determined?</summary>
+                        <p>Charges depend on the selected services, region, usage and agreed commercial terms.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <div id="cdn-planning">
+            <section class="">
+                <div class="wrap">
+                    <div class="heading">
+                        <h2>Regional delivery planning</h2>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Audience</th>
+                                    <th>Planning focus</th>
+                                    <th>Validation</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>East Asia</td>
+                                    <td>Regional peering and cross-border routes</td>
+                                    <td>ISP-level latency and reachability</td>
+                                </tr>
+                                <tr>
+                                    <td>Southeast Asia</td>
+                                    <td>Distributed cache and mobile performance</td>
+                                    <td>Real-user response time and packet loss</td>
+                                </tr>
+                                <tr>
+                                    <td>Europe &amp; North America</td>
+                                    <td>Origin distance and cache efficiency</td>
+                                    <td>Regional TTFB and throughput</td>
+                                </tr>
+                                <tr>
+                                    <td>Mainland China</td>
+                                    <td>Local regulatory and access requirements</td>
+                                    <td>Provider availability and required approvals</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <p>Regions are planning targets, not a statement of deployed Qidian points of presence.</p>
+                </div>
+            </section>
+        </div>
+        <div id="cdn-estimate">
+            <section class="pale">
+                <div class="wrap">
+                    <div class="heading">
+                        <h2>Estimate origin traffic</h2>
+                    </div>
+                    <div class="card estimate"><label for="traffic">Monthly delivery (GB)</label><input id="traffic"
+                            max="100000000" min="0" type="number" value="1000" /><label for="cache-rate">Cache hit ratio
+                            by bytes (%)</label><input id="cache-rate" max="100" min="0" type="range"
+                            value="80" /><output id="cache-label">80%</output>
+                        <div class="estimate-results">
+                            <div>Estimated edge-served traffic<strong id="edge-total">800 GB</strong></div>
+                            <div>Estimated origin traffic<strong id="origin-total">200 GB</strong></div>
+                        </div>
+                        <p class="small">Simplified byte-based estimate; excludes revalidation, prefetch, overhead and
+                            non-cacheable variations. Not a price or performance guarantee.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <section class="">
+            <div class="wrap">
+                <div class="heading">
+                    <h2>Operational considerations</h2>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Security</h3>
+                        <p>Restrict direct origin access where supported; configure TLS, WAF and rate limits according
+                            to application needs.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Observability</h3>
+                        <p>Track cache hit ratio, origin errors, latency percentiles and regional delivery volume.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Deployment</h3>
+                        <p>Validate DNS, cache rules and certificates in staging; prepare rollback and monitoring before
+                            switching traffic.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap">
+            <div class="foot">
+                <div><strong>QIDIAN TECH LIMITED</strong><br />Multi-cloud and edge solutions<br />Hong Kong<br /><a
+                        href="mailto:sales@xinqidian.co">sales@xinqidian.co</a></div>
+                <div><strong>Platforms</strong><br /><a href="aws.html">Amazon Web Services</a><br /><a
+                        href="alibaba.html">Alibaba Cloud</a><br /><a href="tencent.html">Tencent Cloud</a><br /><a
+                        href="cloudflare.html">Cloudflare</a><br /><a href="cdn.html">Global CDN</a><br /></div>
+                <div><strong>Company</strong><br /><a href="about.html">About us</a><br /><a
+                        href="getting-started.html">Getting started</a><br /><a href="faq.html">Support</a><br /><a
+                        href="contact.html">Contact sales</a><br /><a href="privacy.html">Privacy notice</a><br /><a
+                        href="terms.html">Website terms</a></div>
+            </div>
+            <div class="legal">© <span id="year">2026</span> Qidian Tech Limited. All rights reserved. Provider names
+                and trademarks belong to their respective owners. Availability and commercial terms are subject to
+                confirmation.</div>
+        </div>
+    </footer>
+    <script defer="" src="app.js?v=13"></script>
+</body>
+
+</html>
